@@ -22,7 +22,7 @@
 | [pa-5200-series-specsheet](https://www.paloaltonetworks.com/resources/datasheets/pa-5200-series-specsheet) (legacy) | 2024-10-14 | [pa-5200-series-specsheet.pdf](pa-5200-series-specsheet.pdf) |
 | [pa-5400-series](https://www.paloaltonetworks.com/resources/datasheets/pa-5400-series) | 2026-02-27 | [pa-5400-series.pdf](pa-5400-series.pdf) |
 | [pa-5450-series](https://www.paloaltonetworks.com/resources/datasheets/pa-5450-series) | 2026-04-14 | [pa-5450-series.pdf](pa-5450-series.pdf) |
-| [pa-5500-series](https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series) | 2026-09-21 | [pa-5500-series.pdf](pa-5500-series.pdf) |
+| [pa-5500-series](https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series) | 2026-10-27 | [pa-5500-series.pdf](pa-5500-series.pdf) |
 | [pa-7000-series](https://www.paloaltonetworks.com/resources/datasheets/pa-7000-series) (legacy) | 2024-07-16 | [pa-7000-series.pdf](pa-7000-series.pdf) |
 | [pa-7500](https://www.paloaltonetworks.com/resources/datasheets/pa-7500) | 2026-03-12 | [pa-7500.pdf](pa-7500.pdf) |
 | [pa-800-series-datasheet](https://www.paloaltonetworks.com/resources/datasheets/pa-800-series-datasheet) (legacy) | 2023-07-14 | [pa-800-series-datasheet.pdf](pa-800-series-datasheet.pdf) |

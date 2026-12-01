@@ -171,11 +171,11 @@
       "url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5450-series"
     },
     "pa-5500-series.pdf": {
-      "bytes": 2437115,
-      "downloaded": "2026-11-17T19:34:27+00:00",
-      "last_updated": "2026-09-21",
+      "bytes": 1037223,
+      "downloaded": "2026-12-01T00:11:30+00:00",
+      "last_updated": "2026-10-27",
       "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
-      "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf",
+      "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7",
       "title": "pa-5500-series",
       "url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series"
     },
@@ -257,6 +257,6 @@
       "url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/vm-series-spec-sheet"
     }
   },
-  "generated": "2026-11-18T15:30:32+00:00",
+  "generated": "2026-12-01T00:11:30+00:00",
   "source": "https://www.paloaltonetworks.com/resources/datasheets"
 }
