@@ -11710,8 +11710,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -11743,8 +11743,8 @@
           "pan_os": "12.2"
         },
         "ipsec_throughput_mbps": {
-          "value": 34000,
-          "raw": "34 Gbps",
+          "value": null,
+          "raw": "TBD",
           "label": "IPsec VPN throughput",
           "notes": [
             "‡"
@@ -11767,8 +11767,8 @@
           "pan_os": "12.2"
         },
         "new_sessions_per_sec": {
-          "value": 600000,
-          "raw": "600K",
+          "value": null,
+          "raw": "TBD",
           "label": "New sessions per second",
           "notes": [
             "||"
@@ -11819,7 +11819,7 @@
         "interfaces": [
           {
             "type": "10GE Cu mGig",
-            "count": 10
+            "count": 8
           },
           {
             "type": "10GE SFP+",
@@ -11838,8 +11838,8 @@
         "mtbf": "TBD",
         "power_supplies": "1+1 redundant for 110–220 V and DC",
         "raw": {
-          "I/O": "10GE Cu mGig (10), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
-          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 40G/100G (2); Log: 10G SFP+",
+          "I/O": "10GE Cu mGig (8), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
+          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 100G (2); Log: 10G SFP+",
           "Storage Capacity": "960 GB RAID1 SSD pair for system and log storage supported as cold swap; Optional 3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "TBD",
           "Max BTU/hr": "TBD",
@@ -11882,8 +11882,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -11915,8 +11915,8 @@
           "pan_os": "12.2"
         },
         "ipsec_throughput_mbps": {
-          "value": 36000,
-          "raw": "36 Gbps",
+          "value": null,
+          "raw": "TBD",
           "label": "IPsec VPN throughput",
           "notes": [
             "‡"
@@ -11939,8 +11939,8 @@
           "pan_os": "12.2"
         },
         "new_sessions_per_sec": {
-          "value": 971000,
-          "raw": "971K",
+          "value": null,
+          "raw": "TBD",
           "label": "New sessions per second",
           "notes": [
             "||"
@@ -11991,7 +11991,7 @@
         "interfaces": [
           {
             "type": "10GE Cu mGig",
-            "count": 10
+            "count": 8
           },
           {
             "type": "10GE SFP+",
@@ -12010,8 +12010,8 @@
         "mtbf": "TBD",
         "power_supplies": "1+1 redundant for 110–220 V and DC",
         "raw": {
-          "I/O": "10GE Cu mGig (10), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
-          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 40G/100G (2); Log: 10G SFP+",
+          "I/O": "10GE Cu mGig (8), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
+          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 100G (2); Log: 10G SFP+",
           "Storage Capacity": "960 GB RAID1 SSD pair for system and log storage supported as cold swap; Optional 3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "TBD",
           "Max BTU/hr": "TBD",
@@ -12054,8 +12054,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -12087,8 +12087,8 @@
           "pan_os": "12.2"
         },
         "ipsec_throughput_mbps": {
-          "value": 38000,
-          "raw": "38 Gbps",
+          "value": null,
+          "raw": "TBD",
           "label": "IPsec VPN throughput",
           "notes": [
             "‡"
@@ -12111,8 +12111,8 @@
           "pan_os": "12.2"
         },
         "new_sessions_per_sec": {
-          "value": 1010000,
-          "raw": "1.01M",
+          "value": null,
+          "raw": "TBD",
           "label": "New sessions per second",
           "notes": [
             "||"
@@ -12163,7 +12163,7 @@
         "interfaces": [
           {
             "type": "10GE Cu mGig",
-            "count": 10
+            "count": 8
           },
           {
             "type": "10GE SFP+",
@@ -12182,8 +12182,8 @@
         "mtbf": "TBD",
         "power_supplies": "1+1 redundant for 110–220 V and DC",
         "raw": {
-          "I/O": "10GE Cu mGig (10), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
-          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 40G/100G (2); Log: 10G SFP+",
+          "I/O": "10GE Cu mGig (8), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
+          "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 100G (2); Log: 10G SFP+",
           "Storage Capacity": "960 GB RAID1 SSD pair for system and log storage supported as cold swap; Optional 3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "TBD",
           "Max BTU/hr": "TBD",
@@ -12226,8 +12226,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -12322,7 +12322,7 @@
       "hardware": {
         "power_avg_w": 2100.0,
         "power_max_w": 3100.0,
-        "heat_btu_h": 7633,
+        "heat_btu_h": 1638,
         "rack_units": 3,
         "desktop": false,
         "dimensions_mm": {
@@ -12357,7 +12357,7 @@
           "Management I/O": "Out-of-band management: 1G/10G SFP+ (2); Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB 3.2 Gen1 Type A; HSCI: 100G/400G QSFP-DD (2); Log: 10G SFP+ (2)",
           "Storage Capacity": "3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "2,100 W/3,100 W",
-          "Max BTU/hr": "7,633",
+          "Max BTU/hr": "1638",
           "Power Supplies": "2+2 redundant for 220 V and DC; 3+1 redundant for 110 V",
           "Input Voltage": "AC: 100–240 VAC (50–60 Hz); DC: -40 VDC to -60 VDC",
           "Power Supply Output": "AC: 2,700 W/power supply with 220 V or 1,200 W/power supply with 110 V; DC: 2,200 W/power supply",
@@ -12397,8 +12397,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -12493,7 +12493,7 @@
       "hardware": {
         "power_avg_w": 2100.0,
         "power_max_w": 3100.0,
-        "heat_btu_h": 7633,
+        "heat_btu_h": 1638,
         "rack_units": 3,
         "desktop": false,
         "dimensions_mm": {
@@ -12528,7 +12528,7 @@
           "Management I/O": "Out-of-band management: 1G/10G SFP+ (2); Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB 3.2 Gen1 Type A; HSCI: 100G/400G QSFP-DD (2); Log: 10G SFP+ (2)",
           "Storage Capacity": "3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "2,100 W/3,100 W",
-          "Max BTU/hr": "7,633",
+          "Max BTU/hr": "1638",
           "Power Supplies": "2+2 redundant for 220 V and DC; 3+1 redundant for 110 V",
           "Input Voltage": "AC: 100–240 VAC (50–60 Hz); DC: -40 VDC to -60 VDC",
           "Power Supply Output": "AC: 2,700 W/power supply with 220 V or 1,200 W/power supply with 110 V; DC: 2,200 W/power supply",
@@ -12568,8 +12568,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -12664,7 +12664,7 @@
       "hardware": {
         "power_avg_w": 2100.0,
         "power_max_w": 3100.0,
-        "heat_btu_h": 7633,
+        "heat_btu_h": 1638,
         "rack_units": 3,
         "desktop": false,
         "dimensions_mm": {
@@ -12699,7 +12699,7 @@
           "Management I/O": "Out-of-band management: 1G/10G SFP+ (2); Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB 3.2 Gen1 Type A; HSCI: 100G/400G QSFP-DD (2); Log: 10G SFP+ (2)",
           "Storage Capacity": "3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "2,100 W/3,100 W",
-          "Max BTU/hr": "7,633",
+          "Max BTU/hr": "1638",
           "Power Supplies": "2+2 redundant for 220 V and DC; 3+1 redundant for 110 V",
           "Input Voltage": "AC: 100–240 VAC (50–60 Hz); DC: -40 VDC to -60 VDC",
           "Power Supply Output": "AC: 2,700 W/power supply with 220 V or 1,200 W/power supply with 110 V; DC: 2,200 W/power supply",
@@ -12739,8 +12739,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -12835,7 +12835,7 @@
       "hardware": {
         "power_avg_w": 2100.0,
         "power_max_w": 3100.0,
-        "heat_btu_h": 7633,
+        "heat_btu_h": 1638,
         "rack_units": 3,
         "desktop": false,
         "dimensions_mm": {
@@ -12870,7 +12870,7 @@
           "Management I/O": "Out-of-band management: 1G/10G SFP+ (2); Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB 3.2 Gen1 Type A; HSCI: 100G/400G QSFP-DD (2); Log: 10G SFP+ (2)",
           "Storage Capacity": "3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "2,100 W/3,100 W",
-          "Max BTU/hr": "7,633",
+          "Max BTU/hr": "1638",
           "Power Supplies": "2+2 redundant for 220 V and DC; 3+1 redundant for 110 V",
           "Input Voltage": "AC: 100–240 VAC (50–60 Hz); DC: -40 VDC to -60 VDC",
           "Power Supply Output": "AC: 2,700 W/power supply with 220 V or 1,200 W/power supply with 110 V; DC: 2,200 W/power supply",
@@ -12910,8 +12910,8 @@
         "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
         "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
         "file": "pa-5500-series.pdf",
-        "library_last_updated": "2026-09-21",
-        "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+        "library_last_updated": "2026-10-27",
+        "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
       },
       "test_conditions": {
         "pan_os": "12.2",
@@ -13006,7 +13006,7 @@
       "hardware": {
         "power_avg_w": 2100.0,
         "power_max_w": 3100.0,
-        "heat_btu_h": 7633,
+        "heat_btu_h": 1638,
         "rack_units": 3,
         "desktop": false,
         "dimensions_mm": {
@@ -13041,7 +13041,7 @@
           "Management I/O": "Out-of-band management: 1G/10G SFP+ (2); Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB 3.2 Gen1 Type A; HSCI: 100G/400G QSFP-DD (2); Log: 10G SFP+ (2)",
           "Storage Capacity": "3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
           "Power Supply (Avg/Max Power Consumption)": "2,100 W/3,100 W",
-          "Max BTU/hr": "7,633",
+          "Max BTU/hr": "1638",
           "Power Supplies": "2+2 redundant for 220 V and DC; 3+1 redundant for 110 V",
           "Input Voltage": "AC: 100–240 VAC (50–60 Hz); DC: -40 VDC to -60 VDC",
           "Power Supply Output": "AC: 2,700 W/power supply with 220 V or 1,200 W/power supply with 110 V; DC: 2,200 W/power supply",

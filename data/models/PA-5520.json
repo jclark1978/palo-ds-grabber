@@ -12,8 +12,8 @@
     "page_url": "https://www.paloaltonetworks.com/resources/datasheets/pa-5500-series",
     "spec_url": "https://www.paloaltonetworks.com/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/datasheets/pa-5500-series#page=6",
     "file": "pa-5500-series.pdf",
-    "library_last_updated": "2026-09-21",
-    "sha256": "18acd12061844a0fc11689454859e8db5141af5ad068cee7ec22b09aba256caf"
+    "library_last_updated": "2026-10-27",
+    "sha256": "99e22394acc16c0178a00bb2444876dac01d9acee2fe7431b70f4734ba2c0ff7"
   },
   "test_conditions": {
     "pan_os": "12.2",
@@ -45,8 +45,8 @@
       "pan_os": "12.2"
     },
     "ipsec_throughput_mbps": {
-      "value": 36000,
-      "raw": "36 Gbps",
+      "value": null,
+      "raw": "TBD",
       "label": "IPsec VPN throughput",
       "notes": [
         "‡"
@@ -69,8 +69,8 @@
       "pan_os": "12.2"
     },
     "new_sessions_per_sec": {
-      "value": 971000,
-      "raw": "971K",
+      "value": null,
+      "raw": "TBD",
       "label": "New sessions per second",
       "notes": [
         "||"
@@ -121,7 +121,7 @@
     "interfaces": [
       {
         "type": "10GE Cu mGig",
-        "count": 10
+        "count": 8
       },
       {
         "type": "10GE SFP+",
@@ -140,8 +140,8 @@
     "mtbf": "TBD",
     "power_supplies": "1+1 redundant for 110–220 V and DC",
     "raw": {
-      "I/O": "10GE Cu mGig (10), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
-      "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 40G/100G (2); Log: 10G SFP+",
+      "I/O": "10GE Cu mGig (8), 10GE SFP+ (12), 10G/25G SFP28 (8), 40G/100G QSFP28 (6)",
+      "Management I/O": "Out-of-band management: 1G/10G SFP+; Console: RJ-45 console port (1); Console: USB-C; Bootstrap: USB-C; HSCI: 100G (2); Log: 10G SFP+",
       "Storage Capacity": "960 GB RAID1 SSD pair for system and log storage supported as cold swap; Optional 3.84 TB RAID1 SSD pair for system and log storage supported as cold swap",
       "Power Supply (Avg/Max Power Consumption)": "TBD",
       "Max BTU/hr": "TBD",

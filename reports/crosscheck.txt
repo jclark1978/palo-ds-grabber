@@ -3,8 +3,14 @@ Differences usually mean the two documents were measured on different
 PAN-OS releases or one was updated before the other. The series datasheet
 is the source used in data/.
 
-371 values match, 13 differ.
+365 values match, 19 differ.
 
+DIFF  PA-5530          ipsec_throughput_mbps              datasheet=      None (PAN-OS 12.2)  summary=     38000  [summary raw: 38 Gbps]
+DIFF  PA-5520          ipsec_throughput_mbps              datasheet=      None (PAN-OS 12.2)  summary=     36000  [summary raw: 36 Gbps]
+DIFF  PA-5510          ipsec_throughput_mbps              datasheet=      None (PAN-OS 12.2)  summary=     34000  [summary raw: 34 Gbps]
+DIFF  PA-5530          new_sessions_per_sec               datasheet=      None (PAN-OS 12.2)  summary=   1010000  [summary raw: 1.01M]
+DIFF  PA-5520          new_sessions_per_sec               datasheet=      None (PAN-OS 12.2)  summary=    971000  [summary raw: 971K]
+DIFF  PA-5510          new_sessions_per_sec               datasheet=      None (PAN-OS 12.2)  summary=    600000  [summary raw: 600K]
 DIFF  PA-3540          ipsec_throughput_mbps              datasheet=     36000 (PAN-OS 12.2)  summary=     35000  [summary raw: 35 Gbps]
 DIFF  PA-1530-POE      new_sessions_per_sec               datasheet=    220000 (PAN-OS 12.2)  summary=    175000  [summary raw: 175K]
 DIFF  PA-1520-POE      new_sessions_per_sec               datasheet=    180000 (PAN-OS 12.2)  summary=    150000  [summary raw: 150K]
